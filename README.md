@@ -30,10 +30,25 @@ FinanceTracker is an **AI-powered finance tracking web application** that helps 
 
 ## 🛠️ Tech Stack  
 **Frontend:** React.js, Next.js  
-**Backend & Database:** Firebase (Authentication, Firestore)  
-**AI Module:** TensorFlow.js (Planned for predictive analysis)  
+> Used for building an interactive, responsive, and SEO-friendly user interface.  
+
+**Backend:** Next.js API Routes & Inngest  
+> Serverless functions handle background jobs, finance data processing, and AI event automation using **Inngest** for reliable workflows.  
+
+**Database:** PostgreSQL  
+> Stores user transactions, budgets, and analytics data with relational consistency and secure access.  
+
+**Authentication:** Firebase Authentication  
+> Handles user signup/login and token-based security.  
+
+**Deployment & Hosting:** Vercel  
+> Enables continuous deployment, fast builds, and scalable hosting for the Next.js app.  
+
 **Styling:** Tailwind CSS  
+> Provides a clean, mobile-friendly, and modern UI design.  
+
 **Version Control:** Git & GitHub  
+> For collaborative development and open-source version management.  
 
 ---
 
@@ -52,3 +67,4 @@ npm install
 
 # Run the development server
 npm run dev
+
